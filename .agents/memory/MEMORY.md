@@ -1,0 +1,3 @@
+- [Subscription access](subscription-access.md) — Keep trial and paid eligibility server-owned; the client consumes explicit active-access flags.
+- [Mini-app media](mini-app-media.md) — Resize and compress generated imagery before bundling to protect mobile load time.
+- [Kindergarten content level](kindergarten-content.md) — Keep Smart Kids Academy worksheet and game questions very easy for kindergarten students.

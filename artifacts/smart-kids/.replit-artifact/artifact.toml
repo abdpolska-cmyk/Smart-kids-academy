@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Smart Kids Academy"
+version = "1.0.0"
+id = "artifacts/smart-kids"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22937
+
+[services.development]
+run = "pnpm --filter @workspace/smart-kids run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/smart-kids", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/smart-kids/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22937"
+BASE_PATH = "/"
